@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou o David Nepomuceno 👋
 
-<!--
-**DavidNepomucemo/DavidNepomucemo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (ADS) e profissional de vendas técnicas, em transição para a área de dados e automação de processos.
 
-Here are some ideas to get you started:
+## Sobre mim
+- 🎓 Estudando ADS — atualmente focado em lógica de programação e Java
+- 💼 Experiência com vendas técnicas e automação de processos comerciais usando IA
+- 🎯 Objetivo: atuar com dados e automação, construindo soluções que facilitam o trabalho das pessoas
+- 📍 São Paulo, Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Estudando e praticando
+- Java e lógica de programação
+- SQL e bancos de dados
+- Python para automação e análise de dados
+- Power BI e dashboards comerciais
+
+## Projetos
+Em construção — os primeiros projetos de estudo e automação serão publicados aqui.
